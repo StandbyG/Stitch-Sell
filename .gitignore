@@ -1,0 +1,28 @@
+# Archivos y carpetas de Node
+node_modules
+*.log
+npm-debug.log*
+.DS_Store
+.env
+.env.local
+
+# Build artifacts
+dist
+dist-ssr
+/build
+/out
+
+# Backend
+/backend/node_modules
+/backend/db/*.db # Ignora la base de datos SQLite
+/backend/*.log
+/backend/.env
+
+# Frontend
+/frontend/node_modules
+/frontend/dist
+/frontend/.env
+
+# IDEs
+.idea
+.vscode
